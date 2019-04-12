@@ -25,6 +25,15 @@ Here's a neat resource with some helpful programming terms to know for Particle.
 
 **void** is an empty value. This is used as a function call. `void x();`
 
+### Arrays
+
+*Arrays allow storing multiple values of the same data type in the same variable with an integer index number*
+
+`int array[size] = { value0, value1, value2};`  
+* `size` is the integer number of elements in the array; In this case, three.
+* (array[0] == value0), (array[1] == value1), ext.
+* Note that the array index starts at 0 for the first element, meaning the last element's index will be (size - 1).
+
 ## Control Structures
 
 *Some of the building blocks for coding in C++.*
@@ -33,14 +42,13 @@ Here's a neat resource with some helpful programming terms to know for Particle.
 
 *One of the most basic methods of using data to control flow.*
 
-`if (expression) statement // This statement runs if the expression is true`
-
+`if (expression) statement // This statement runs if the expression is true`  
 * `expression` can be a boolean variable, or a function or statement that returns a bool value.
 * Multiple statements can be used by enclosing them in `{ }`.
 
 `if (expression) statement1 else statement2 // statement1 runs if the expression is true, otherwise runs statement2`
 
-* `else statement2` runs when expression is false, so you dont need to check the expression again.
+* `else statement2` runs when expression is false, so you don't need to check the expression again.
 
 ```
 if (expression1)
