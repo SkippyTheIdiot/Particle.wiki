@@ -1,4 +1,16 @@
-Here's a neat resource with some helpful programming terms to know for Particle.
+*Here's a neat resource with some helpful programming terms to know for Particle.*
+
+***
+**To Be Added**
+* C++
+  * `setup();`
+  * `loop();`
+* Particle
+  * Mesh
+  * Map
+* Neopixels
+  * Pixel Type 
+***
 
 # Basics
 
