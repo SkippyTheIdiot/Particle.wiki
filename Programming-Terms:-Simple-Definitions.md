@@ -60,7 +60,7 @@
 
 `if (expression) statement1 else statement2 // statement1 runs if the expression is true, otherwise runs statement2`
 
-* `else statement2` runs when expression is false, so you don't need to check the expression again.
+* `else statement2` runs when `expression` is false, so you don't need to check the expression again.
 
 ```
 if (expression1)
@@ -96,3 +96,22 @@ switch (variable)
 ```
 
 * `variable` should be an integer variable.
+
+## C++ & Particle Structure
+
+*Elements of the code you need to know.*
+
+**`void setup()`**  
+Setup is quite simply where you run the code to prime your device for it's functions.  
+This is usually where you set pin modes, Cloud and Mesh, as well as code you only want to run once.
+
+**`void loop()`**  
+Loop is where you usually put your application code. It runs through to the end then starts again, infinitely.
+
+**`map(int value, int fromStart, int fromEnd, int toStart, int toEnd);`**  
+  
+*Refer to the [Particle Reference Documentation](https://docs.particle.io/reference/device-os/firmware/xenon/#map-).*
+
+**`Mesh.subscribe(const char *name, function);` & `Mesh.publish(const char *name, const char *data)`**  
+Used to send and receive messages through the local mesh network.  
+*Refer to the [Particle Reference Documentation](https://docs.particle.io/reference/device-os/firmware/xenon/#publish-).*
